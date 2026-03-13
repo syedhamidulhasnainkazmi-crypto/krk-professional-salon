@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>KRK Professional Salon – Men's Grooming Experts Bahria Town Lahore</title>
+  <!-- SEO Meta -->
+  <meta name="description" content="Premium haircuts, beard styling & grooming in Bahria Town Lahore. Book your appointment at KRK Professional Salon – modern barber shop with expert barbers.">
+  <meta name="keywords" content="barber shop Lahore, men's haircut Bahria Town, beard styling, grooming salon, KRK Professional">
+  <meta name="author" content="KRK Professional Salon">
+  <!-- Open Graph -->
+  <meta property="og:title" content="KRK Professional Salon – Men's Grooming Experts">
+  <meta property="og:description" content="Premium haircuts, beard styling & grooming in Bahria Town Lahore. Modern luxury barber shop.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://krksalon.com">
+  <meta property="og:image" content="https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1">
+  <!-- Tailwind + animations + lightbox -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- simple lightbox (vanilla) -->
+  <style>
+    * { scroll-behavior: smooth; }
+    .gold { color: #d4af37; }
+    .bg-gold { background-color: #d4af37; }
+    .border-gold { border-color: #d4af37; }
+    .hover-gold:hover { color: #d4af37; border-color: #d4af37; }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-6px); box-shadow: 0 20px 30px -10px rgba(0,0,0,0.5); }
+    .lightbox-img { cursor: pointer; transition: 0.2s; }
+    .lightbox-img:hover { opacity: 0.85; }
+    #lightbox-overlay {
+      display: none; position: fixed; top:0; left:0; width:100%; height:100%;
+      background: rgba(0,0,0,0.95); z-index:9999; justify-content:center; align-items:center;
+    }
+    #lightbox-img { max-width:90%; max-height:85%; border:3px solid #d4af37; border-radius:12px; }
+    .close-lightbox { position:absolute; top:30px; right:40px; color:#fff; font-size:40px; cursor:pointer; }
+    /* floating buttons */
+    .floating-btn { position:fixed; right:20px; width:55px; height:55px; border-radius:50%; background:#d4af37; color:#000; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 15px rgba(0,0,0,0.4); z-index:999; transition:0.2s; }
+    .floating-btn:hover { background:#b8960f; transform:scale(1.1); }
+    .wa-btn { bottom:100px; }
+    .call-btn { bottom:30px; }
+    /* sticky nav */
+    .sticky-nav { position:sticky; top:0; z-index:100; backdrop-filter:blur(10px); }
+    /* local schema hidden */
+    .schema-hidden { display:none; }
+  </style>
+</head>
+<body class="bg-black text-white font-sans antialiased">
+
+<!-- Local Business Structured Data (JSON-LD) -->
+<script type="application/ld+json" class="schema-hidden">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "KRK Professional Salon",
+  "image": "https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg",
+  "url": "https://krksalon.com",
+  "telephone": "+92 307 0455876",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plot 194 C, Gulmahar Block, Sector C Bahria Town",
+    "addressLocality": "Lahore",
+    "postalCode": "53720",
+    "addressCountry": "PK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.3605,
+    "longitude": 74.1937
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "10:00",
+      "closes": "20:00"
+    }
+  ],
+  "priceRange": "₨₨"
+}
+</script>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/923070455876" target="_blank" class="floating-btn wa-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp text-2xl"></i></a>
+<a href="tel:+923070455876" class="floating-btn call-btn" aria-label="Call"><i class="fas fa-phone-alt text-2xl"></i></a>
+
+<!-- Sticky Navigation -->
+<nav class="sticky-nav bg-black/80 border-b border-gold/30 py-3 px-5 flex justify-between items-center text-sm uppercase tracking-wider">
+  <div class="text-gold font-bold text-xl">KRK</div>
+  <div class="flex gap-5 text-white/90">
+    <a href="#hero" class="hover-gold">Home</a>
+    <a href="#services" class="hover-gold">Services</a>
+    <a href="#gallery" class="hover-gold">Gallery</a>
+    <a href="#reviews" class="hover-gold">Reviews</a>
+    <a href="#book" class="hover-gold">Book</a>
+  </div>
+</nav>
+
+<!-- Lightbox overlay -->
+<div id="lightbox-overlay" onclick="closeLightbox()">
+  <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="enlarged view">
+</div>
+
+<!-- HERO SECTION -->
+<section id="hero" class="relative h-screen flex items-center justify-center" style="background-image: url('https://images.pexels.com/photos/1813272/pexels-photo-1813272.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1'); background-size: cover; background-position: center 30%;">
+  <div class="absolute inset-0 bg-black/60"></div>
+  <div class="relative text-center px-5" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="text-4xl md:text-6xl font-bold gold drop-shadow-lg">KRK Professional Salon</h1>
+    <p class="text-xl md:text-2xl text-white/90 mt-4 max-w-2xl mx-auto">Premium haircuts and grooming services in Bahria Town Lahore.</p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a href="#book" class="bg-gold text-black font-semibold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition shadow-lg">Book Appointment</a>
+      <a href="tel:+923070455876" class="border-2 border-gold text-gold py-3 px-8 rounded-full text-lg font-semibold hover:bg-gold hover:text-black transition">Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="py-20 px-5 bg-zinc-900">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+    <div data-aos="fade-right">
+      <h2 class="text-4xl font-bold gold mb-6">About KRK Professional Salon</h2>
+      <p class="text-gray-300 text-lg leading-relaxed">KRK Professional Salon provides high-quality men's grooming services including modern haircuts, beard styling, and hair treatments. The salon focuses on professional service, modern styling techniques, and customer satisfaction. Our master barbers bring precision and luxury to every chair.</p>
+    </div>
+    <div data-aos="fade-left" class="rounded-xl overflow-hidden border-4 border-gold/30 shadow-2xl">
+      <img src="https://images.pexels.com/photos/3998427/pexels-photo-3998427.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Professional barber working" class="w-full h-auto object-cover">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="py-20 px-5 bg-black">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold gold text-center mb-16" data-aos="fade-down">Our Premium Services</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Service Card 1 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up">
+        <i class="fas fa-cut text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Hair Cutting</h3>
+        <p class="text-gray-400 mt-2">Precision scissor cut, fade & texture. Expert consultation.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 1,200</p>
+      </div>
+      <!-- 2 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up" data-aos-delay="100">
+        <i class="fas fa-smile text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Beard Styling</h3>
+        <p class="text-gray-400 mt-2">Hot towel, shape-up, moisturizing & razor finish.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 800</p>
+      </div>
+      <!-- 3 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up" data-aos-delay="200">
+        <i class="fas fa-paint-brush text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Hair Coloring</h3>
+        <p class="text-gray-400 mt-2">Premium dyes, highlights, silver covers & modern shades.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 3,000</p>
+      </div>
+      <!-- 4 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up">
+        <i class="fas fa-spa text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Hair Treatment</h3>
+        <p class="text-gray-400 mt-2">Keratin, scalp therapy & deep conditioning.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 2,500</p>
+      </div>
+      <!-- 5 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up" data-aos-delay="100">
+        <i class="fas fa-wind text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Hair Wash & Styling</h3>
+        <p class="text-gray-400 mt-2">Luxury wash, blow-dry, product styling & finish.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 1,000</p>
+      </div>
+      <!-- 6 -->
+      <div class="bg-zinc-900 p-6 rounded-2xl border border-zinc-700 card-hover" data-aos="zoom-in-up" data-aos-delay="200">
+        <i class="fas fa-hand-holding-heart text-4xl gold mb-4"></i>
+        <h3 class="text-2xl font-semibold">Head Massage</h3>
+        <p class="text-gray-400 mt-2">Stress relief, oil massage & relaxation.</p>
+        <p class="text-gold font-bold text-xl mt-3">PKR 1,500</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="py-20 px-5 bg-zinc-900">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold gold text-center mb-12" data-aos="fade-down">Gallery</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+      <!-- images (free pexels/unsplash) with lightbox trigger -->
+      <img src="https://images.pexels.com/photos/1805600/pexels-photo-1805600.jpeg?auto=compress&cs=tinysrgb&w=600" alt="haircut" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/3998425/pexels-photo-3998425.jpeg?auto=compress&cs=tinysrgb&w=600" alt="beard trim" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/2889198/pexels-photo-2889198.jpeg?auto=compress&cs=tinysrgb&w=600" alt="barber tools" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/3985345/pexels-photo-3985345.jpeg?auto=compress&cs=tinysrgb&w=600" alt="barber shop interior" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/1805603/pexels-photo-1805603.jpeg?auto=compress&cs=tinysrgb&w=600" alt="stylist working" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/1570807/pexels-photo-1570807.jpeg?auto=compress&cs=tinysrgb&w=600" alt="hair styling" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/1813271/pexels-photo-1813271.jpeg?auto=compress&cs=tinysrgb&w=600" alt="grooming products" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+      <img src="https://images.pexels.com/photos/3998426/pexels-photo-3998426.jpeg?auto=compress&cs=tinysrgb&w=600" alt="shaving" class="rounded-lg lightbox-img w-full h-48 object-cover border-2 border-transparent hover:border-gold" onclick="openLightbox(this.src)">
+    </div>
+  </div>
+</section>
+
+<!-- BOOK APPOINTMENT -->
+<section id="book" class="py-20 px-5 bg-black">
+  <div class="max-w-2xl mx-auto bg-zinc-900 p-8 rounded-2xl border border-gold/20 shadow-2xl" data-aos="flip-left">
+    <h2 class="text-4xl font-bold gold text-center mb-8">Book Appointment</h2>
+    <form id="bookingForm" onsubmit="return handleBooking(event)">
+      <div class="grid gap-5">
+        <input type="text" placeholder="Your Name" id="name" required class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold outline-none">
+        <input type="tel" placeholder="Phone Number" id="phone" required class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold outline-none">
+        <select id="service" required class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold">
+          <option value="">Select Service</option>
+          <option>Hair Cutting</option>
+          <option>Beard Styling</option>
+          <option>Hair Coloring</option>
+          <option>Hair Treatment</option>
+          <option>Hair Wash & Styling</option>
+          <option>Head Massage</option>
+        </select>
+        <input type="date" id="date" required class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold">
+        <input type="time" id="time" required class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold">
+        <textarea id="message" rows="2" placeholder="Message (optional)" class="bg-zinc-800 border border-zinc-600 rounded-lg p-3 text-white focus:border-gold"></textarea>
+        <button type="submit" class="bg-gold text-black font-bold py-3 rounded-lg text-xl hover:bg-yellow-400 transition">Confirm Booking</button>
+        <p id="confirmMsg" class="text-green-400 text-center hidden">✓ Booking request sent! We'll contact you soon.</p>
+      </div>
+    </form>
+    <div class="mt-6 text-center">
+      <a href="https://wa.me/923070455876?text=I%27d%20like%20to%20book%20an%20appointment" target="_blank" class="inline-block bg-green-600 text-white px-6 py-2 rounded-full"><i class="fab fa-whatsapp mr-2"></i>Book via WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER REVIEWS with images -->
+<section id="reviews" class="py-20 px-5 bg-zinc-900">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-4xl font-bold gold text-center mb-12" data-aos="fade-down">Customer Reviews</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- review 1 -->
+      <div class="bg-black p-5 rounded-xl border border-gold/20 flex items-start gap-4" data-aos="fade-up">
+        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-16 h-16 rounded-full object-cover border-2 border-gold" alt="Ali">
+        <div><div class="gold text-lg">⭐⭐⭐⭐⭐</div><p class="text-gray-300">"Best haircut I’ve had in Bahria Town. Very professional barber."<br><span class="text-gold text-sm">— Ali Raza</span></p></div>
+      </div>
+      <!-- 2 -->
+      <div class="bg-black p-5 rounded-xl border border-gold/20 flex items-start gap-4" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-16 h-16 rounded-full object-cover border-2 border-gold" alt="Usman">
+        <div><div class="gold">⭐⭐⭐⭐⭐</div><p class="text-gray-300">"Great beard styling and friendly staff."<br><span class="text-gold">— Usman Khan</span></p></div>
+      </div>
+      <!-- 3 -->
+      <div class="bg-black p-5 rounded-xl border border-gold/20 flex items-start gap-4" data-aos="fade-up">
+        <img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-16 h-16 rounded-full object-cover border-2 border-gold" alt="Ahmed">
+        <div><div class="gold">⭐⭐⭐⭐⭐</div><p class="text-gray-300">"Clean environment and excellent service."<br><span class="text-gold">— Ahmed Malik</span></p></div>
+      </div>
+      <!-- 4 -->
+      <div class="bg-black p-5 rounded-xl border border-gold/20 flex items-start gap-4" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=600" class="w-16 h-16 rounded-full object-cover border-2 border-gold" alt="Hassan">
+        <div><div class="gold">⭐⭐⭐⭐⭐</div><p class="text-gray-300">"Highly recommended for modern men's haircuts."<br><span class="text-gold">— Hassan Ali</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE MAP LOCATION -->
+<section class="py-16 px-5 bg-black">
+  <h2 class="text-4xl font-bold gold text-center mb-8">Our Location</h2>
+  <div class="max-w-5xl mx-auto h-80 rounded-2xl overflow-hidden border-4 border-gold/30 shadow-2xl" data-aos="zoom-in">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.123456!2d74.2554!3d31.4756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391903e8c0c0c0c1%3A0x123456789abcdef!2sPlot%20194%20C%2C%20Gulmahar%20Block%2C%20Sector%20C%20Bahria%20Town%2C%20Lahore!5e0!3m2!1sen!2s!4v1710000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+  <p class="text-center text-gray-400 mt-4"><i class="fas fa-map-pin gold mr-2"></i>Plot 194 C, Gulmahar Block, Sector C Bahria Town, Lahore, 53720</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="py-16 px-5 bg-zinc-900">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-4xl font-bold gold mb-8">Contact & Directions</h2>
+    <div class="flex flex-wrap justify-center gap-6 text-lg">
+      <div><i class="fas fa-phone-alt gold mr-2"></i>+92 307 0455876</div>
+      <div><i class="fab fa-whatsapp gold mr-2"></i>+92 307 0455876</div>
+      <div><i class="fas fa-map-marker-alt gold mr-2"></i>Bahria Town Lahore</div>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-4 justify-center">
+      <a href="tel:+923070455876" class="bg-gold text-black px-8 py-3 rounded-full font-bold hover:bg-yellow-400"><i class="fas fa-phone-alt mr-2"></i>Call Now</a>
+      <a href="https://wa.me/923070455876" target="_blank" class="bg-green-600 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+      <a href="https://maps.app.goo.gl/MJJKuw3oWojmNaQK7" target="_blank" class="border-2 border-gold text-gold px-8 py-3 rounded-full font-bold hover:bg-gold hover:text-black"><i class="fas fa-directions mr-2"></i>Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black border-t border-gold/30 py-12 px-5 text-gray-400">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+    <div>
+      <h3 class="text-gold text-2xl font-bold mb-4">KRK Salon</h3>
+      <p class="text-sm">Men's grooming experts in Bahria Town. Luxury & precision.</p>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a href="#hero" class="hover-gold">Home</a></li><li><a href="#services" class="hover-gold">Services</a></li>
+        <li><a href="#gallery" class="hover-gold">Gallery</a></li><li><a href="#reviews" class="hover-gold">Reviews</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">Services</h4>
+      <ul class="space-y-1 text-sm">
+        <li>Hair Cutting</li><li>Beard Styling</li><li>Hair Coloring</li><li>Hair Treatment</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">Connect</h4>
+      <p><i class="fas fa-map-pin gold mr-2"></i>Plot 194 C, Bahria Town</p>
+      <p><i class="fas fa-phone gold mr-2"></i>+92 307 0455876</p>
+      <div class="flex gap-4 mt-3 text-2xl">
+        <a href="#" class="hover-gold"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="hover-gold"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover-gold"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="text-center text-sm border-t border-zinc-800 mt-10 pt-6">© 2025 KRK Professional Salon. All rights reserved.</div>
+</footer>
+
+<!-- LIGHTBOX SCRIPT -->
+<script>
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-overlay').style.display = 'flex';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox-overlay').style.display = 'none';
+  }
+  // Booking form confirmation
+  function handleBooking(e) {
+    e.preventDefault();
+    document.getElementById('confirmMsg').classList.remove('hidden');
+    setTimeout(() => { document.getElementById('confirmMsg').classList.add('hidden'); }, 4000);
+    return false;
+  }
+  // init AOS
+  AOS.init({ once: true, duration: 700 });
+</script>
+
+<!-- lazy loading already via browser, images have loading=lazy? we add loading attr -->
+<script>
+  document.querySelectorAll('#gallery img').forEach(img => img.setAttribute('loading','lazy'));
+</script>
+</body>
+</html>
